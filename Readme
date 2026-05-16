@@ -1,0 +1,29 @@
+Step 1 --> Dataset Ingestion 
+            |
+            |
+Step 2 --> Preprocessing & Cleaning 
+            |
+            |
+Step 3 --> Feature Engineering
+            |
+            |
+Step 4 --> Simple RNN
+            |
+            |
+Step 5 --> Model into .h5 file
+            |
+            |
+Step 6 --> Streamlit Web App
+            |
+            |
+Step 7 --> Deployment
+
+
+#### How Deep Learning Genrates embedding for the Data ?
+##### Ans --> [Embedding Layer] -- uses -- Word embeddings --.(word2vec) --> convert [ Row Text Data - Numeric Value]
+
+
+#### Step by STep Working of embedding Layer :-->
+Step 1. Tokenization  
+Step 2. Embedding Lookup --> Embedding Matrix
+Step 3. Sequence of Vectors
